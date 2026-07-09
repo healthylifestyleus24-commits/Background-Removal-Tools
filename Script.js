@@ -6,7 +6,7 @@
  *
  * SETUP:
  *   1. Get a free API key at https://www.remove.bg/api
- *   2. Replace "PASTE_YOUR_REMOVE_BG_API_KEY_HERE" below
+ *   2. Replace "b827KEadmbBQzUdcXbRWgAvF" below
  *   3. Open index.html in your browser — done!
  *
  * ═══════════════════════════════════════════════════════
