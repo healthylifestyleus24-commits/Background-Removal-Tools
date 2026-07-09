@@ -1,1 +1,766 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>BgEraser AI – Free Background Remover | Instant Transparent PNG</title>
+  <meta name="description" content="Remove image backgrounds instantly with AI. Get crystal-clear transparent PNGs in seconds. Powered by remove.bg. Free, fast and no sign-up required." />
+  <meta name="keywords" content="background remover, remove background, transparent PNG, AI background removal, free background eraser, remove.bg" />
+  <meta name="author" content="BgEraser AI" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BgEraser AI – Free Background Remover" />
+  <meta property="og:description" content="Remove image backgrounds instantly with AI. Get crystal-clear transparent PNGs in seconds." />
+  <meta property="og:image" content="https://placehold.co/1200x630/6366f1/ffffff?text=BgEraser+AI" />
+  <meta property="og:url" content="https://bgeraser.ai" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BgEraser AI – Free Background Remover" />
+  <meta name="twitter:description" content="Remove image backgrounds instantly with AI." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#" class="nav-logo" aria-label="BgEraser AI Home">
+        <div class="logo-icon">
+          <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+        </div>
+        <span class="logo-text">Bg<span class="logo-accent">Eraser</span> <span class="logo-ai">AI</span></span>
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#upload-section" class="nav-link">Try It</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-controls">
+        <!-- Theme Toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <i class="fa-solid fa-moon" id="themeIcon" aria-hidden="true"></i>
+        </button>
+
+        <a href="#upload-section" class="btn btn-primary btn-sm nav-cta">
+          <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+          <span>Try Free</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle mobile menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#features" class="mobile-nav-link">Features</a></li>
+        <li><a href="#upload-section" class="mobile-nav-link">Try It</a></li>
+        <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="hero" aria-labelledby="heroHeading">
+    <!-- Animated background blobs -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content">
+      <!-- Badge -->
+      <div class="hero-badge" aria-label="Powered by AI">
+        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+        <span>Powered by remove.bg AI</span>
+      </div>
+
+      <!-- Heading -->
+      <h1 class="hero-title" id="heroHeading">
+        Remove Backgrounds
+        <span class="hero-title-gradient">Instantly</span>
+        with AI
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="hero-subtitle">
+        Upload any photo and our AI removes the background in seconds —
+        completely free. Get a transparent PNG ready for any project.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta-group" role="group" aria-label="Call to action buttons">
+        <a href="#upload-section" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-upload" aria-hidden="true"></i>
+          <span>Remove Background Free</span>
+        </a>
+        <a href="#features" class="btn btn-ghost btn-lg">
+          <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
+          <span>See How It Works</span>
+        </a>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="hero-stats" role="list" aria-label="Platform statistics">
+        <div class="stat-item" role="listitem">
+          <span class="stat-number">5M+</span>
+          <span class="stat-label">Images Processed</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-number">99.8%</span>
+          <span class="stat-label">Accuracy Rate</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item" role="listitem">
+          <span class="stat-number">&lt;5s</span>
+          <span class="stat-label">Processing Time</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Illustration -->
+    <div class="hero-illustration" aria-hidden="true">
+      <div class="hero-card-stack">
+        <div class="hero-img-card hero-img-before">
+          <div class="card-label">Before</div>
+          <div class="hero-img-placeholder">
+            <i class="fa-solid fa-image"></i>
+            <div class="checker-bg"></div>
+          </div>
+        </div>
+        <div class="hero-img-card hero-img-after">
+          <div class="card-label card-label-after">After</div>
+          <div class="hero-img-placeholder">
+            <div class="checker-bg visible"></div>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        <div class="hero-arrow-badge">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FEATURES SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="features-section" id="features" aria-labelledby="featuresHeading">
+    <div class="section-container">
+      <!-- Section Header -->
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+          <span>Why BgEraser AI?</span>
+        </div>
+        <h2 class="section-title" id="featuresHeading">Everything You Need</h2>
+        <p class="section-subtitle">Professional-grade background removal with cutting-edge AI technology.</p>
+      </div>
+
+      <!-- Feature Cards Grid -->
+      <div class="features-grid" role="list">
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon feature-icon-purple">
+            <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">AI-Powered Precision</h3>
+          <p class="feature-desc">State-of-the-art neural networks detect and remove backgrounds with pixel-perfect accuracy, even for complex subjects like hair and fur.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon feature-icon-blue">
+            <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Lightning Fast</h3>
+          <p class="feature-desc">Get your transparent PNG in under 5 seconds. Our optimised pipeline processes images at incredible speed without sacrificing quality.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon feature-icon-green">
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Privacy First</h3>
+          <p class="feature-desc">Your images are processed securely. We never store your photos and all data is encrypted in transit using industry-standard TLS.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon feature-icon-orange">
+            <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Before / After Slider</h3>
+          <p class="feature-desc">Compare the original and processed image side-by-side with our interactive drag slider to see the precise difference AI makes.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon feature-icon-pink">
+            <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">HD Downloads</h3>
+          <p class="feature-desc">Download your result as a full-resolution transparent PNG. HD versions available for professional and commercial use cases.</p>
+        </article>
+
+        <article class="feature-card" role="listitem">
+          <div class="feature-icon feature-icon-cyan">
+            <i class="fa-solid fa-images" aria-hidden="true"></i>
+          </div>
+          <h3 class="feature-title">Multiple Formats</h3>
+          <p class="feature-desc">Supports JPG, JPEG, PNG and WebP inputs up to 12 MB. Our AI handles portraits, products, animals, cars and more.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       HOW IT WORKS
+  ═══════════════════════════════════════════ -->
+  <section class="how-section" aria-labelledby="howHeading">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-list-ol" aria-hidden="true"></i>
+          <span>Simple Process</span>
+        </div>
+        <h2 class="section-title" id="howHeading">3 Simple Steps</h2>
+        <p class="section-subtitle">No account needed. No watermarks. Just pure AI magic.</p>
+      </div>
+
+      <div class="steps-row" role="list">
+        <div class="step-card" role="listitem">
+          <div class="step-number" aria-hidden="true">01</div>
+          <div class="step-icon"><i class="fa-solid fa-upload" aria-hidden="true"></i></div>
+          <h3 class="step-title">Upload Your Image</h3>
+          <p class="step-desc">Drag & drop or click to upload. Supports JPG, PNG, and WebP up to 12 MB.</p>
+        </div>
+        <div class="step-connector" aria-hidden="true">
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div class="step-card" role="listitem">
+          <div class="step-number" aria-hidden="true">02</div>
+          <div class="step-icon"><i class="fa-solid fa-microchip" aria-hidden="true"></i></div>
+          <h3 class="step-title">AI Processes It</h3>
+          <p class="step-desc">Our AI model analyses your photo and precisely removes the background in seconds.</p>
+        </div>
+        <div class="step-connector" aria-hidden="true">
+          <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <div class="step-card" role="listitem">
+          <div class="step-number" aria-hidden="true">03</div>
+          <div class="step-icon"><i class="fa-solid fa-download" aria-hidden="true"></i></div>
+          <h3 class="step-title">Download & Use</h3>
+          <p class="step-desc">Download your transparent PNG instantly. Free for personal and commercial use.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       UPLOAD / TOOL SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="upload-section" id="upload-section" aria-labelledby="uploadHeading">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+          <span>Start Now — It's Free</span>
+        </div>
+        <h2 class="section-title" id="uploadHeading">Remove Your Background</h2>
+        <p class="section-subtitle">Upload a photo and watch the magic happen.</p>
+      </div>
+
+      <!-- Tool Card -->
+      <div class="tool-card glass-card" id="toolCard">
+
+        <!-- ── UPLOAD STATE ── -->
+        <div class="tool-state" id="uploadState" aria-live="polite">
+          <!-- Drop Zone -->
+          <div
+            class="drop-zone"
+            id="dropZone"
+            role="button"
+            tabindex="0"
+            aria-label="Drop zone: drag and drop an image here or click to upload"
+            aria-describedby="dropZoneHint"
+          >
+            <!-- Hidden file input -->
+            <input
+              type="file"
+              id="fileInput"
+              accept="image/jpeg,image/jpg,image/png,image/webp"
+              aria-label="File upload input"
+              aria-hidden="true"
+              tabindex="-1"
+            />
+
+            <!-- Drop Zone Content -->
+            <div class="drop-zone-content">
+              <div class="drop-icon-wrapper" aria-hidden="true">
+                <div class="drop-icon-ring"></div>
+                <div class="drop-icon-ring ring-2"></div>
+                <div class="drop-icon-center">
+                  <i class="fa-solid fa-cloud-arrow-up drop-icon"></i>
+                </div>
+              </div>
+
+              <h3 class="drop-title">Drag & Drop Your Image</h3>
+              <p class="drop-subtitle" id="dropZoneHint">or click to browse files</p>
+
+              <div class="drop-formats" aria-label="Accepted formats">
+                <span class="format-badge">JPG</span>
+                <span class="format-badge">JPEG</span>
+                <span class="format-badge">PNG</span>
+                <span class="format-badge">WebP</span>
+              </div>
+              <p class="drop-limit">Max file size: <strong>12 MB</strong></p>
+
+              <button class="btn btn-primary btn-upload" id="uploadBtn" type="button" aria-label="Click to upload image from your device">
+                <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+                <span>Choose Image</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Error Message -->
+          <div class="error-message" id="errorMessage" role="alert" aria-live="assertive" aria-atomic="true" hidden>
+            <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+            <span id="errorText">Something went wrong.</span>
+            <button class="error-close" id="errorClose" aria-label="Dismiss error">&times;</button>
+          </div>
+        </div>
+
+        <!-- ── PREVIEW STATE ── -->
+        <div class="tool-state" id="previewState" hidden aria-live="polite">
+          <div class="preview-layout">
+            <!-- Image preview -->
+            <div class="preview-img-wrapper">
+              <div class="preview-label">Original Image</div>
+              <img id="previewImg" src="" alt="Uploaded image preview" class="preview-img" loading="lazy" />
+              <div class="preview-info" id="previewInfo" aria-label="File information"></div>
+            </div>
+
+            <!-- Actions -->
+            <div class="preview-actions">
+              <div class="preview-actions-header">
+                <i class="fa-solid fa-check-circle preview-actions-icon" aria-hidden="true"></i>
+                <h3>Image Ready!</h3>
+                <p>Looking good! Click the button below to remove the background using AI.</p>
+              </div>
+
+              <!-- Progress Bar -->
+              <div class="progress-wrapper" id="progressWrapper" hidden aria-label="Upload progress">
+                <div class="progress-label">
+                  <span>Processing...</span>
+                  <span id="progressPercent">0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Processing progress">
+                  <div class="progress-fill" id="progressFill"></div>
+                </div>
+              </div>
+
+              <button class="btn btn-primary btn-lg btn-full" id="removeBtn" type="button" aria-label="Remove background from uploaded image">
+                <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                <span>Remove Background</span>
+              </button>
+              <button class="btn btn-ghost btn-full" id="resetBtn1" type="button" aria-label="Reset and upload a different image">
+                <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                <span>Choose Different Image</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── LOADING STATE ── -->
+        <div class="tool-state" id="loadingState" hidden aria-live="polite" aria-label="Processing your image">
+          <div class="loading-wrapper">
+            <!-- Animated Spinner -->
+            <div class="ai-loader" aria-hidden="true">
+              <div class="ai-loader-ring ring-a"></div>
+              <div class="ai-loader-ring ring-b"></div>
+              <div class="ai-loader-ring ring-c"></div>
+              <div class="ai-loader-core">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+            </div>
+
+            <h3 class="loading-title">AI is Working...</h3>
+            <p class="loading-subtitle" id="loadingSubtitle">Analysing your image</p>
+
+            <!-- Processing Steps -->
+            <div class="loading-steps" role="list" aria-label="Processing steps">
+              <div class="loading-step active" id="step1" role="listitem">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span>Image uploaded</span>
+              </div>
+              <div class="loading-step" id="step2" role="listitem">
+                <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
+                <span>Detecting subject</span>
+              </div>
+              <div class="loading-step" id="step3" role="listitem">
+                <i class="fa-regular fa-circle" aria-hidden="true"></i>
+                <span>Removing background</span>
+              </div>
+              <div class="loading-step" id="step4" role="listitem">
+                <i class="fa-regular fa-circle" aria-hidden="true"></i>
+                <span>Finalising output</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── RESULT STATE ── -->
+        <div class="tool-state" id="resultState" hidden aria-live="polite">
+          <!-- Before / After Comparison Slider -->
+          <div class="result-header">
+            <div class="result-badge">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              Background Removed Successfully!
+            </div>
+          </div>
+
+          <div class="comparison-section">
+            <h3 class="comparison-title">Before / After Comparison</h3>
+            <p class="comparison-hint">
+              <i class="fa-solid fa-left-right" aria-hidden="true"></i>
+              Drag the slider to compare
+            </p>
+
+            <!-- Slider Container -->
+            <div
+              class="comparison-slider-wrapper"
+              id="sliderWrapper"
+              role="slider"
+              aria-label="Before and after comparison slider"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="50"
+              tabindex="0"
+            >
+              <!-- After image (transparent checker) -->
+              <div class="comparison-img-container comparison-after">
+                <div class="checker-overlay" aria-hidden="true"></div>
+                <img id="resultImg" src="" alt="Image with background removed" class="comparison-img" loading="lazy" />
+                <div class="slider-label slider-label-right">After</div>
+              </div>
+
+              <!-- Before image (original) clipped -->
+              <div class="comparison-img-container comparison-before" id="beforePanel">
+                <img id="beforeImg" src="" alt="Original image before background removal" class="comparison-img" loading="lazy" />
+                <div class="slider-label slider-label-left">Before</div>
+              </div>
+
+              <!-- Slider Handle -->
+              <div class="slider-handle" id="sliderHandle" aria-hidden="true">
+                <div class="slider-line"></div>
+                <div class="slider-btn">
+                  <i class="fa-solid fa-left-right"></i>
+                </div>
+                <div class="slider-line"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Download Buttons -->
+          <div class="download-section">
+            <h3 class="download-title">Download Your Image</h3>
+            <div class="download-buttons" role="group" aria-label="Download options">
+              <button class="btn btn-primary btn-lg" id="downloadBtn" type="button" aria-label="Download transparent PNG">
+                <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                <span>Download PNG</span>
+              </button>
+              <button class="btn btn-secondary btn-lg" id="downloadHdBtn" type="button" aria-label="Download HD version">
+                <i class="fa-solid fa-crown" aria-hidden="true"></i>
+                <span>Download HD</span>
+              </button>
+            </div>
+            <p class="download-note">
+              <i class="fa-solid fa-info-circle" aria-hidden="true"></i>
+              HD download uses an additional API call for full-resolution output.
+            </p>
+          </div>
+
+          <!-- Reset -->
+          <div class="result-reset">
+            <button class="btn btn-ghost btn-full" id="resetBtn2" type="button" aria-label="Process another image">
+              <i class="fa-solid fa-plus-circle" aria-hidden="true"></i>
+              <span>Process Another Image</span>
+            </button>
+          </div>
+        </div>
+
+      </div><!-- /.tool-card -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TRUST / SOCIAL PROOF SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="trust-section" aria-labelledby="trustHeading">
+    <div class="section-container">
+      <h2 class="trust-heading" id="trustHeading">Trusted by creators worldwide</h2>
+      <div class="trust-logos" aria-label="Supported use cases">
+        <div class="trust-item">
+          <i class="fa-solid fa-store" aria-hidden="true"></i>
+          <span>E-Commerce</span>
+        </div>
+        <div class="trust-item">
+          <i class="fa-solid fa-camera" aria-hidden="true"></i>
+          <span>Photography</span>
+        </div>
+        <div class="trust-item">
+          <i class="fa-solid fa-palette" aria-hidden="true"></i>
+          <span>Graphic Design</span>
+        </div>
+        <div class="trust-item">
+          <i class="fa-solid fa-film" aria-hidden="true"></i>
+          <span>Video Production</span>
+        </div>
+        <div class="trust-item">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          <span>Social Media</span>
+        </div>
+        <div class="trust-item">
+          <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+          <span>Education</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FAQ SECTION
+  ═══════════════════════════════════════════ -->
+  <section class="faq-section" id="faq" aria-labelledby="faqHeading">
+    <div class="section-container faq-container">
+      <div class="section-header">
+        <div class="section-badge">
+          <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+          <span>Got Questions?</span>
+        </div>
+        <h2 class="section-title" id="faqHeading">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Everything you need to know about BgEraser AI.</p>
+      </div>
+
+      <div class="faq-list" role="list">
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq1-answer">
+            <span>How does the background removal work?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq1-answer" hidden>
+            <p>BgEraser AI uses the <strong>remove.bg API</strong>, which employs deep learning neural networks trained on millions of images. The AI accurately identifies the subject (person, product, animal, car, etc.) and removes the background, producing a clean transparent PNG.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq2-answer">
+            <span>Is it completely free to use?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq2-answer" hidden>
+            <p>The app is free, but it requires a <strong>remove.bg API key</strong>. remove.bg offers a free tier with 50 API credits per month. Each background removal uses 1 credit. You can sign up for free at <a href="https://www.remove.bg/api" target="_blank" rel="noopener noreferrer">remove.bg/api</a>.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq3-answer">
+            <span>What image formats and sizes are supported?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq3-answer" hidden>
+            <p>We support <strong>JPG, JPEG, PNG and WebP</strong> images up to <strong>12 MB</strong> in size. For best results, use images with clear subjects and reasonable contrast against the background.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq4-answer">
+            <span>Are my images stored or shared?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq4-answer" hidden>
+            <p>No. Images are sent directly from your browser to the remove.bg API over an encrypted HTTPS connection. We never store, log, or share your images. Remove.bg's own privacy policy applies to API processing.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq5-answer">
+            <span>What is the difference between PNG and HD download?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq5-answer" hidden>
+            <p>The standard <strong>PNG download</strong> gives you a preview-size transparent image (up to 0.25 megapixels on the free tier). The <strong>HD download</strong> requests the full-resolution output, which may use additional API credits depending on your plan.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq6-answer">
+            <span>How do I get a remove.bg API key?</span>
+            <i class="fa-solid fa-chevron-down faq-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="faq-answer" id="faq6-answer" hidden>
+            <p>Visit <a href="https://www.remove.bg/api" target="_blank" rel="noopener noreferrer">remove.bg/api</a>, create a free account, and navigate to the API Keys section. Copy your key and paste it into the <code>API_KEY</code> variable in <code>script.js</code>.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CTA BANNER
+  ═══════════════════════════════════════════ -->
+  <section class="cta-section" aria-labelledby="ctaHeading">
+    <div class="section-container">
+      <div class="cta-card glass-card">
+        <div class="cta-content">
+          <h2 class="cta-title" id="ctaHeading">Ready to Remove Your Background?</h2>
+          <p class="cta-subtitle">Join millions of creators using AI to perfect their images.</p>
+          <a href="#upload-section" class="btn btn-white btn-lg" aria-label="Get started with background removal">
+            <i class="fa-solid fa-rocket" aria-hidden="true"></i>
+            <span>Get Started — It's Free</span>
+          </a>
+        </div>
+        <div class="cta-decoration" aria-hidden="true">
+          <div class="cta-blob cta-blob-1"></div>
+          <div class="cta-blob cta-blob-2"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-brand">
+          <a href="#" class="nav-logo footer-logo" aria-label="BgEraser AI Home">
+            <div class="logo-icon">
+              <i class="fa-solid fa-scissors" aria-hidden="true"></i>
+            </div>
+            <span class="logo-text">Bg<span class="logo-accent">Eraser</span> <span class="logo-ai">AI</span></span>
+          </a>
+          <p class="footer-tagline">Professional AI background removal, free for everyone.</p>
+          <div class="footer-socials" role="list" aria-label="Social media links">
+            <a href="#" class="social-link" role="listitem" aria-label="Twitter">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" role="listitem" aria-label="GitHub">
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" role="listitem" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+            </a>
+            <a href="#" class="social-link" role="listitem" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links Column -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Product</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#features" class="footer-link">Features</a></li>
+            <li><a href="#upload-section" class="footer-link">Background Remover</a></li>
+            <li><a href="#faq" class="footer-link">FAQ</a></li>
+            <li><a href="https://www.remove.bg/api" target="_blank" rel="noopener noreferrer" class="footer-link">remove.bg API</a></li>
+          </ul>
+        </div>
+
+        <!-- Resources Column -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Resources</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="https://www.remove.bg/api#pricing" target="_blank" rel="noopener noreferrer" class="footer-link">API Pricing</a></li>
+            <li><a href="https://www.remove.bg/api#documentation" target="_blank" rel="noopener noreferrer" class="footer-link">API Docs</a></li>
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms of Service</a></li>
+          </ul>
+        </div>
+
+        <!-- API Key CTA Column -->
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Get API Key</h4>
+          <p class="footer-api-desc">Set up your free remove.bg API key to start using BgEraser AI.</p>
+          <a href="https://www.remove.bg/api" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm footer-api-btn" aria-label="Get remove.bg API key">
+            <i class="fa-solid fa-key" aria-hidden="true"></i>
+            <span>Get Free API Key</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="footerYear"></span> BgEraser AI. All rights reserved. Powered by <a href="https://www.remove.bg" target="_blank" rel="noopener noreferrer" class="footer-link-inline">remove.bg</a>.</p>
+        <div class="footer-bottom-links">
+          <a href="#" class="footer-link-sm">Privacy</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="footer-link-sm">Terms</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="footer-link-sm">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════
+       TOAST NOTIFICATIONS
+  ═══════════════════════════════════════════ -->
+  <div class="toast-container" id="toastContainer" role="region" aria-live="polite" aria-label="Notifications"></div>
+
+  <!-- ═══════════════════════════════════════════
+       BACK TO TOP BUTTON
+  ═══════════════════════════════════════════ -->
+  <button class="back-to-top" id="backToTop" aria-label="Scroll back to top" title="Back to top" hidden>
+    <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
 
